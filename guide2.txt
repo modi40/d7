@@ -1,0 +1,25 @@
+Step 1: Create the file
+In your Linux terminal, run:
+nano topo_sort.c
+
+Step 2: Paste and Save
+Paste the corrected code above. Press CTRL+O, Enter, and CTRL+X.
+
+Step 3: Compile the code
+Run the command:
+cc topo_sort.c
+
+Step 4: Run the program
+Execute using:
+./a.out
+
+Step 5: Demonstration of Input
+1. "Enter number of vertices": Type '3' and press Enter.
+2. Enter the adjacency matrix (1 if edge exists, 0 otherwise):
+   0 1 0
+   0 0 1
+   0 0 0
+   (This represents 0 -> 1 -> 2)
+
+Step 6: View Results
+The program will output the vertices in topological order (e.g., 0 1 2).
